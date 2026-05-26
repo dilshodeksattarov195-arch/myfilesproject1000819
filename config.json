@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "searchsecrypt",
+        "uuid": 5665023,
+        "checksum": "kzmiq"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
